@@ -4,7 +4,7 @@ This repository will release the source code and pretrained weights for our late
 **"Towards Inclusive Communication: A Unified LLM-Based Framework for Sign Language, Lip Movements, and Audio Understanding"**
 
 ## Overview
-UniSLA-LLM is a unified framework that integrates **sign language, lip movements, and audio** to generate spoken-language text.  
+UniSLA is a unified framework that integrates **sign language, lip movements, and audio** to generate spoken-language text.  
 It supports multiple tasks within a single model, including:
 - **Sign Language Translation (SLT)**
 - **Visual Speech Recognition (VSR)**
